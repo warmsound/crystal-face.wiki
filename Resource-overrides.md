@@ -1,3 +1,5 @@
+# Layouts
+
 ## round-240x240
 
 ### vivoactive3 (base)
@@ -22,9 +24,13 @@ Appeared to work as per `fenix5s`. However, does not support per-second updates 
 
 ## semiround-215x180
 
-## 735xt
+### 735xt
 Squeezed layout: smaller icons, thinner goal meter and move bar stroke. Goal meters stretch the full height of the curved sides of the watch (would look strange if the meters stopped short of the flat top/bottom). Shares small time fonts with `round-218x218`, so moved smaller time fonts to `resources-small-time` folder, and updated jungle accordingly.
 
 Like `approachs60`, `735xt` does not support floors, so update settings/properties accordingly. The smaller icons meant that the battery fill code also needed tweaking.
 
 No per-second updates in low power mode, so hide seconds and stretch move bar across.
+
+# Internationalisation
+
+TODO.
