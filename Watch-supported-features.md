@@ -11,7 +11,9 @@
 | fenix5s          | 2.x           | round-218x218     | 64      |      |                |    |        |
 | fenix5x          | 2.x           | round-240x240     | 64      |      |                |    |        |
 | fenix5chronos    | 2.x           | round-218x218     | 64      | No   |                |    |        |
+| fr230            | **1.x**       | semiround-215x180 | **16**  | No   | No             | No | No     |
 | fr235            | **1.x**       | semiround-215x180 | **16**  | No   | No             |    | No     |
+| fr630            | **1.x**       | semiround-215x180 | **16**  | No   | No             | No | No     |
 | fr645            | 2.x           | round-240x240     | 64      |      |                |    |        |
 | fr645m           | 2.x           | round-240x240     | 64      |      |                |    |        |
 | fr735xt          | 2.x           | semiround-215x180 | **16**  | No   |                |    | No     |
