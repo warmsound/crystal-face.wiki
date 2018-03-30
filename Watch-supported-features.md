@@ -17,6 +17,8 @@
 | fr645            | 2.x           | round-240x240     | 64      |      |                |    |        |
 | fr645m           | 2.x           | round-240x240     | 64      |      |                |    |        |
 | fr735xt          | 2.x           | semiround-215x180 | **16**  | No   |                |    | No     |
+| fr920xt          | **1.x**       | rectangle-205x148 | **16**  | No   | No             | No | No     |
 | fr935            | 2.x           | round-240x240     | 64      |      |                |    |        |
+| vivoactive       | **1.x**       | rectangle-205x148 | **64**  | No   | No             | No | No     |
 | vivoactive3      | 2.x           | round-240x240     | 64      |      |                |    |        |
 | vivoactive3_hr   | 2.x           | rectangle-148x205 | 64      | No   |                |    |        |
