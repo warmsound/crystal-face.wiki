@@ -5,8 +5,8 @@
 | d2bravo_titanium | **1.x**       | round-218x218     | **16**  | No   | No             |    | No     |
 | d2charlie        | 2.x           | round-240x240     | 64      |      |                |    |        |
 | descentmk1       | 2.x           | round-240x240     | 64      |      |                |    |        |
-| fenix3           | **1.x**       | round-218x128     | **16**  | No   | No             | No | No     |
-| fenix3_hr        | **1.x**       | round-218x128     | **16**  | No   | No             |    | No     |
+| fenix3           | **1.x**       | round-218x218     | **16**  | No   | No             | No | No     |
+| fenix3_hr        | **1.x**       | round-218x218     | **16**  | No   | No             |    | No     |
 | fenix5           | 2.x           | round-240x240     | 64      |      |                |    |        |
 | fenix5s          | 2.x           | round-218x218     | 64      |      |                |    |        |
 | fenix5x          | 2.x           | round-240x240     | 64      |      |                |    |        |
