@@ -22,3 +22,6 @@ This is a common problem with the Garmin system. Please try the following steps:
 
 ## What is the move bar?
 The move bar is a Garmin concept: it reminds you to keep moving. After one hour of inactivity, the first segment fills in. After each subsequent 15 minutes of inactivity, another segment fills in. Segments are completely cleared when you walk a short distance.
+
+## Why do the seconds hide after a short time?
+This is unfortunately a limitation of Connect IQ 1.x watches: they are only able to update the screen each second when in "high power" mode. Once in "low power" mode, the screen only updates once per minute, so it makes sense to hide the seconds, rather than to show a stuck, out-of-date number.
