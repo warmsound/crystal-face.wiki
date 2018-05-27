@@ -1,0 +1,24 @@
+# Crystal FAQ
+
+## How do I customise the watch face?
+Customisation is via the watch face's settings. These can be accessed either in the Garmin Connect mobile app, or in the Garmin Express desktop app. Please see these instructions from Garmin for more details:
+
+https://support.garmin.com/faqSearch/en-US/faq/content/SPo0TFvhQO04O36Y5TYRh5
+
+## I can't see a setting for changing between 12 and 24 hour mode, or from statute (feet) to metric (metres) units!
+These settings can be changed on the watch itself; the watch face will pick up the new setting. The setting will be specific to the watch, but, for example, on vívoactive® 3, the settings are as follows:
+
+* **12/24 hour mode**: Menu > Clocks > Time > Time Format
+* **Statute/metric units**: Menu > Settings > System > Units
+
+## I can't install the watch face. Garmin is asking me to update my software/firmware, but I'm already on the latest version!
+This is a common problem with the Garmin system. Please try the following steps:
+
+* Turn off bluetooth
+* Restart the watch
+* Restart the phone
+* Turn bluetooth back on
+* Re-attempt installation
+
+## What is the move bar?
+The move bar is a Garmin concept: it reminds you to keep moving. After one hour of inactivity, the first segment fills in. After each subsequent 15 minutes of inactivity, another segment fills in. Segments are completely cleared when you walk a short distance.
