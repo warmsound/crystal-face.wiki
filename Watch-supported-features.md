@@ -21,4 +21,4 @@
 | fr935            | 2.x           | round-240x240     | 64      |      |                |    |        |
 | vivoactive       | **1.x**       | rectangle-205x148 | **64**  | No   | No             | No | No     |
 | vivoactive3      | 2.x           | round-240x240     | 64      |      |                |    |        |
-| vivoactive3_hr   | 2.x           | rectangle-148x205 | 64      | No   |                |    |        |
+| vivoactive_hr    | 2.x           | rectangle-148x205 | 64      | No   |                |    |        |
