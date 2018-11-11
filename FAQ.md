@@ -29,5 +29,13 @@ This is unfortunately a limitation of Connect IQ 1.x watches: they are only able
 ## How does the Time Zone City setting work?
 On CIQ 2.x watches, you can type in a city name (case insensitive). Supported cities are listed [here](https://docs.google.com/spreadsheets/d/14qEA3kO2nj7_M9_8b6Y9KiBRk2hq5TIC5F3Y6BbpsKE/edit?usp=sharing). Where multiple cities of the same name exist, currently, the one with the largest population will be chosen. The watch will then request that city's time zone via the internet. Requests can only happen at intervals of 5 minutes. While waiting for a response, "..." will be shown on the watch face, beneath the city name. If the city is unrecognised, "???" will be shown. HTTP errors will be shown as e.g. "404 error". If you leave the city name empty, the usual goal meter values will be shown instead.
 
-## Why does the Sunrise/Sunset data field show "...", and not a time?
-The Sunrise/Sunset feature needs your GPS location. To make this available to Crystal, you will need to start recording an activity, and then return to the watch face. Once Crystal knows your location, it will save it so that you do not need to do this again, unless you change location significantly. Instead of starting a recording, some watches also allow you to save your current location: this will also provide your location to Crystal. The Sunrise/Sunset time is always shown in your local time zone.
+## Why does the Sunrise/Sunset data field show "gps?", and not a time?
+The Sunrise/Sunset feature needs your GPS location. To make this available to Crystal, you will need to start recording an activity, and then return to the watch face. Once Crystal knows your location, it will save it so that you do not need to do this again, unless you change location significantly. Instead of starting a recording, some watches also allow you to save your current location: this will also provide your location to Crystal.
+
+## Why does the Weather data field show "gps?" or "key?", and not the weather?
+The Weather feature needs your GPS location, like Sunrise/Sunset: please see the answer above.
+
+You will also need to sign up for a free API key from [OpenWeatherMap](https://openweathermap.org/). You will receive an e-mail containing the key, something like `d72271af214d870eb94fe8f9af450db3`. Copy and paste this key into the "OpenWeatherMap Key" box on Crystal's settings page.
+
+## The Weather data field is wrong or out-of-date!
+Even though Crystal checks the latest weather conditions from OpenWeatherMap every 30 minutes, OpenWeatherMap themselves may take up to 2 hours to update the weather, for Free accounts. This means that a "night" icon may be continue to be shown for a short while after sunrise, and a "day" icon for a short while after sunset.
