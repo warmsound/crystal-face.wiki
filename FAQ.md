@@ -35,7 +35,7 @@ The Sunrise/Sunset feature needs your GPS location. To make this available to Cr
 ## Why does the Weather data field show "gps?" or "key?", and not the weather?
 The Weather feature needs your GPS location, like Sunrise/Sunset: please see the answer above.
 
-You will also need to sign up for a free API key from [OpenWeatherMap](https://openweathermap.org/). You will receive an e-mail containing the key, something like `d72271af214d870eb94fe8f9af450db3`. Copy and paste this key into the "OpenWeatherMap Key" box on Crystal's settings page.
+Starting with Crystal version 2.2.3, you no longer need to sign up for your own OpenWeatherMap API key, as [OpenWeatherMap are very supportive](https://openweathermap.org/faq) of free and open-source (FOSS) projects, and have kindly agreed to lift the access limits on Crystal's own internal key.
 
 ## The Weather data field is wrong or out-of-date!
 Even though Crystal checks the latest weather conditions from OpenWeatherMap every 30 minutes, OpenWeatherMap themselves may take up to 2 hours to update the weather, for Free accounts. This means that a "night" icon may be continue to be shown for a short while after sunrise, and a "day" icon for a short while after sunset.
