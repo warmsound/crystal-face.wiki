@@ -32,7 +32,7 @@ On CIQ 2.x watches, you can type in a city name (case insensitive). Supported ci
 ## Why does the Sunrise/Sunset data field show "gps?", and not a time?
 The Sunrise/Sunset feature needs your GPS location. To make this available to Crystal, you will need to start recording an activity, and then return to the watch face. Once Crystal knows your location, it will save it so that you do not need to do this again, unless you change location significantly. Instead of starting a recording, some watches also allow you to save your current location: this will also provide your location to Crystal.
 
-## Why does the Weather data field show "gps?" or "key?", and not the weather?
+## Why does the Weather or Humidity data field show "gps?", and not the expected value?
 The Weather feature needs your GPS location, like Sunrise/Sunset: please see the answer above.
 
 Starting with Crystal version 2.2.3, you no longer need to sign up for your own OpenWeatherMap API key, as [OpenWeatherMap are very supportive](https://openweathermap.org/faq) of free and open-source (FOSS) projects, and have kindly agreed to lift the access limits on Crystal's own internal key.
