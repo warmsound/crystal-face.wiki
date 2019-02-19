@@ -26,7 +26,7 @@ The move bar is a Garmin concept: it reminds you to keep moving. After one hour 
 ## Why do the seconds hide after a short time?
 This is unfortunately a limitation of Connect IQ 1.x watches: they are only able to update the screen each second when in "high power" mode. Once in "low power" mode, the screen only updates once per minute, so it makes sense to hide the seconds, rather than to show a stuck, out-of-date number.
 
-## How does the Time Zone City setting work?
+## How does the Add Local Time in City setting work?
 On CIQ 2.x watches, you can type in a city name (case insensitive). Supported cities are listed [here](https://docs.google.com/spreadsheets/d/14qEA3kO2nj7_M9_8b6Y9KiBRk2hq5TIC5F3Y6BbpsKE/edit?usp=sharing). Where multiple cities of the same name exist, currently, the one with the largest population will be chosen. The watch will then request that city's time zone via the internet. Requests can only happen at intervals of 5 minutes. While waiting for a response, "..." will be shown on the watch face, beneath the city name. If the city is unrecognised, "???" will be shown. If you leave the city name empty, the usual goal meter values will be shown instead.
 
 ## Why does the Sunrise/Sunset data field show "gps?", and not a time?
